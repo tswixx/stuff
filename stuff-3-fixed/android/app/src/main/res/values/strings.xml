@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">Things</string>
+    <string name="tab_inbox">Inbox</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_someday">Someday</string>
+    <string name="tab_logbook">Logbook</string>
+    <string name="tab_projects">Projects</string>
+    <string name="tab_areas">Areas</string>
+    <string name="tab_tags">Tags</string>
+    
+    <!-- Actions -->
+    <string name="action_add">Add To-Do</string>
+    <string name="action_add_task">Add a new to-do</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_done">Done</string>
+    <string name="action_complete">Complete</string>
+    <string name="action_share">Share</string>
+    
+    <!-- Task fields -->
+    <string name="field_title">Title</string>
+    <string name="field_notes">Notes</string>
+    <string name="field_when">When</string>
+    <string name="field_deadline">Deadline</string>
+    <string name="field_start_date">Start Date</string>
+    <string name="field_reminder">Reminder</string>
+    <string name="field_tags">Tags</string>
+    <string name="field_project">Project</string>
+    <string name="field_area">Area</string>
+    <string name="field_checklist">Checklist</string>
+    <string name="field_checklist_item">Checklist item</string>
+    
+    <!-- Dates -->
+    <string name="date_today">Today</string>
+    <string name="date_tomorrow">Tomorrow</string>
+    <string name="date_someday">Someday</string>
+    <string name="date_anytime">Anytime</string>
+    <string name="date_evening">Evening</string>
+    <string name="date_weekend">Weekend</string>
+    <string name="date_next_week">Next Week</string>
+    <string name="date_pick_date">Pick date</string>
+    
+    <!-- Status -->
+    <string name="status_open">Open</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_inbox">Inbox</string>
+    <string name="status_cancelled">Cancelled</string>
+    
+    <!-- Messages -->
+    <string name="msg_empty_inbox">Your Inbox is empty.</string>
+    <string name="msg_empty_today">Nothing due today. Enjoy your day!</string>
+    <string name="msg_empty_upcoming">No upcoming to-dos.</string>
+    <string name="msg_empty_someday">No someday to-dos.</string>
+    <string name="msg_empty_logbook">Nothing in your Logbook yet.</string>
+    <string name="msg_empty_projects">No projects yet.</string>
+    <string name="msg_empty_areas">No areas yet.</string>
+    <string name="msg_empty_tags">No tags yet.</string>
+    <string name="msg_add_first">Tap the + button to add your first to-do.</string>
+    <string name="msg_save_success">Saved successfully.</string>
+    <string name="msg_delete_success">Deleted.</string>
+    <string name="msg_complete_success">Marked as completed.</string>
+    
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete this to-do?</string>
+    <string name="dialog_delete_message">This cannot be undone.</string>
+    <string name="dialog_delete_project_title">Delete this project?</string>
+    <string name="dialog_delete_project_message">The to-dos contained within will also be deleted. This cannot be undone.</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_badge">Badge Count</string>
+    <string name="settings_text_size">Text Size</string>
+    <string name="settings_week_start">First Day of Week</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    
+    <!-- Navigation drawer -->
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_upcoming">Upcoming</string>
+    <string name="nav_someday">Someday</string>
+    <string name="nav_logbook">Logbook</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_areas">Areas</string>
+    <string name="nav_tags">Tags</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_help">Help &amp; Support</string>
+    
+    <!-- Quick entry -->
+    <string name="quick_entry_hint">Enter a new to-do</string>
+    
+    <!-- Time -->
+    <string name="time_morning">Morning</string>
+    <string name="time_noon">Noon</string>
+    <string name="time_afternoon">Afternoon</string>
+    <string name="time_evening_short">Evening</string>
+    
+    <!-- Reminder -->
+    <string name="reminder_none">None</string>
+    <string name="reminder_at_time">At time of day</string>
+    <string name="reminder_deadline">On deadline</string>
+    <string name="reminder_turn_on_notifications">Turn on notifications</string>
+</resources>
